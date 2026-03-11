@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="kaa">
+<head>
+<meta charset="UTF-8">
+<title>Top Nukus Restoranlar</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+<h1>Nukus TOP Kafe ham Restoranlar</h1>
+<nav>
+<a href="index.html">Bas bet</a>
+<a href="about.html">Restoranlar</a>
+<a href="gallery.html">Galereya</a>
+<a href="contact.html">Baylanıs</a>
+</nav>
+</header>
+
+<!-- Slider fon rasmlar -->
+<div class="slider">
+<div class="slide" style="background-image:url('caption.jpg');">
+<div class="slider-text">
+<h2>BUMER CAKE</h2>
+<p>En jaqsı tort hám shirinlikler</p>
+</div>
+</div>
+<div class="slide" style="background-image:url('orig.jpg');">
+<div class="slider-text">
+<h2>FOREST RESTAURANT</h2>
+<p>Tabiyat menen shashlıq hám milliy taamlar</p>
+</div>
+</div>
+<div class="slide" style="background-image:url('orig\ \(1\).jpg');">
+<div class="slider-text">
+<h2>PREMIER LOUNGE</h2>
+<p>Lux va komfortli muhitte dam aliw</p>
+</div>
+</div>
+</div>
+
+<footer>
+<p>© 2026 Nukus Restoranlar</p>
+</footer>
+
+<script>
+let slideIndex = 0;
+showSlides();
+function showSlides(){
+  let slides = document.getElementsByClassName("slide");
+  for(let i=0;i<slides.length;i++){slides[i].style.opacity=0;}
+  slideIndex++;
+  if(slideIndex>slides.length){slideIndex=1;}
+  slides[slideIndex-1].style.opacity=1;
+  setTimeout(showSlides,4000);
+}
+</script> 
+
+</body>
+</html>
